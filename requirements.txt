@@ -1,0 +1,5 @@
+Flask
+qrcode
+reportlab
+python-docx
+gunicorn
